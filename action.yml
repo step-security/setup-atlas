@@ -85,7 +85,7 @@ runs:
     - name: Restore Atlas Binary
       id: atlas-bin-cache
       if: runner.os != 'Windows'
-      uses: actions/cache/restore@v6
+      uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: ${{ steps.atlas-install.outputs.dir }}
         # Saved keys carry the installed build, so this never hits exactly and
@@ -115,7 +115,7 @@ runs:
       if: >-
         runner.os != 'Windows' &&
         steps.atlas-bin-cache.outputs.cache-matched-key != format('{0}{1}', steps.atlas-install.outputs.key, steps.atlas-install-run.outputs.installed)
-      uses: actions/cache/save@v6
+      uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         path: ${{ steps.atlas-install.outputs.dir }}
         key: ${{ steps.atlas-install.outputs.key }}${{ steps.atlas-install-run.outputs.installed }}
@@ -172,7 +172,7 @@ runs:
         echo "trimmed=$TRIMMED" >> "$GITHUB_OUTPUT"
     - name: Cache Atlas Grant
       if: steps.trim_token.outputs.trimmed != ''
-      uses: actions/cache@v6
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
       with:
         # Cache only the grant files; the CLI's other state under ~/.atlas is not needed across runs.
         path: |
