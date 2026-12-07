@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "ariga/setup-atlas",
+    "synced_tag": "v0.6",
+    "synced_commit": "c2de7bd12ab9f9a143ae5a6280b5b416c7c43021",
+    "archived": false
+  }
+}
